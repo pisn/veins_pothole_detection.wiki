@@ -20,7 +20,9 @@ Let's take a look on what is necessary to edit this simulation to fit your needs
 
 ## Changing the scenario
 
-You can use any SUMO scenario needed, including OpenStreetMap extracted ones. But you want to make sure it is in correct format.
+You can use any SUMO scenario needed, including OpenStreetMap extracted ones. Vehicle flows can be generated using SUMO [netedit](https://sumo.dlr.de/docs/Netedit/index.html) or any external tool suitable for you. There might be a useful one suitable for your needs in SUMO [contributed software.](https://sumo.dlr.de/docs/Contributed/index.html)
+
+You want to make sure the map and the routes are in correct format. Everything must be in "SUMO plain xml descriptions" (*.edg.xml, *.nod.xml, *.rou.xml, etc). It cannot be in OpenStreetMap *.osm.xml files, for instance. If needed, use the [netconvert](https://sumo.dlr.de/docs/netconvert.html) tool to make needed convertions. Also, there must be a .cfg configuration file. It has a very simple template, and you can manually assemble it if needed. Take the "osm.sumo.cfg" file as an example. 
 
 ## Positioning the potholes
 
