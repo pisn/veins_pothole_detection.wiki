@@ -1,6 +1,4 @@
-This is a Veins simulator workspace, developed to simulate VANETs message dispersal in pothole detection applications. 
-
-This simulator has been developed taking the veins erlangen example as a starting point. 
+This is a Veins simulator workspace, developed to simulate VANETs message dispersal in pothole detection applications for academic purposes. This simulator has been developed taking the veins erlangen example as a starting point. 
 
 # How to run
 
