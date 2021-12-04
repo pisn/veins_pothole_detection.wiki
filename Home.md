@@ -16,7 +16,11 @@ The pre-configured simulation scenario is a simulation of vehicles flowing throu
 
 # Editing to run our own simulation
 
+Let's take a look on what is necessary to edit this simulation to fit your needs.
+
 ## Changing the scenario
+
+You can use any SUMO scenario needed, including OpenStreetMap extracted ones. But you want to make sure it is in correct format.
 
 ## Positioning the potholes
 
