@@ -35,3 +35,6 @@ You might also generate potholes uniformly random using the pothole-creator.py s
 
 $: python3 pothole-creator.py --edges=osm.edg.xml --nodes=osm.nod.xml --routes=teste.rou.xml --output=potholes.csv --potholes=30
 
+# Results
+
+Every simulation run generates three files: a .vci, a .sca and a .sci file. The .sca file is specially useful to extract aggregate information over the simulations. You can output directly to the file using the **recordScalar/recordStatistic ** function. In the example scenario, the potholes hit cout for each node is written in this file. Therefore, we can use the pothole-statistics.pt script to count total pothole hit and compare "General" and "With potholes warning" execution.
