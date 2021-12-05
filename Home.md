@@ -24,3 +24,14 @@ You want to make sure the map and the routes are in correct format. Everything m
 
 ## Positioning the potholes
 
+The potholes.csv file must contain the list of potholes to be put in the roads for the simulation. The list must contain exactly these columns, seperated by commas:
+
+* Sumo RoadId
+* Position (in meters, starting from the edge
+* Lane number on which the pothole is (zero based)
+* Route ID - the name of the route in which this pothole is. If you have more than one active route passing over the same edges and want vehicles in all of them to pass through the potholes, you need to make sure there is an entry for each route Id. 
+
+You might also generate potholes uniformly random using the pothole-creator.py script in the root directory. You need to pass the edges, nodes and routes xml files as argument, together with the output path and the number of potholes to be created per route. The example scenario, for instance, contains 30 potholes per route randomly placed. To do this, execute: 
+
+$: python3 pothole-creator.py --edges=osm.edg.xml --nodes=osm.nod.xml --routes=teste.rou.xml --output=potholes.csv --potholes=30
+
